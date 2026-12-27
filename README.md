@@ -10,6 +10,7 @@ a text game!you wake up in a strange place with endless dark...Someone is here?W
 这是一个基于C++开发的课程个人小项目，主要用来练习对栈和队列的使用。（IDE：Dev-C++ 5.11；）
 你需要用方向键控制移动，收集钥匙离开迷宫。
 制作过程没有花费太多时间。。。只是个练手小项目（web前端项目准备中！目前写好了html和css框架，就差js和cg绘制了）
+**感兴趣可以在咱的个人游戏项目看捏！预计会有中英双语版滴**
 **如何运行**
 1.下载cpp文件；
 2.使用能够编译C++的编译器打开；
